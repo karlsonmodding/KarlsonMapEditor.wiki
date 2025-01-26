@@ -11,11 +11,11 @@ There are a few functions, added along side the default functions, which provide
 `$:GameObject:Find($!name string)` -> Unity's `GameObject.Find`. Returns GameObject.  
 `$:GameObject:Instantiate($!obj object)` -> Unity's `Object.Instantiate`. object should be a GameObject.  
 `$:GameObject:Destroy($!obj object)` -> Unity's `Object.Destroy`. object should be a GameObject.  
-`$:Vector2($x number, $y number)` -> Unity's `new Vector2`
-`$:Vector3($x number, $y number, $z number)` -> Unity's `new Vector3`
-`$:Quaternion($x number, $y number, $z number, $w number)` -> Unity's `new Quaternion`
-`$:ToEuler($quaternion object)` -> Convert from Quaternion to Vector3
-`$:FromEuler($quaternion object)` -> Convert from Vector3 to Quaternion
+`$:Vector2($x number, $y number)` -> Unity's `new Vector2`  
+`$:Vector3($x number, $y number, $z number)` -> Unity's `new Vector3`  
+`$:Quaternion($x number, $y number, $z number, $w number)` -> Unity's `new Quaternion`  
+`$:ToEuler($quaternion object)` -> Convert from Quaternion to Vector3  
+`$:FromEuler($quaternion object)` -> Convert from Vector3 to Quaternion  
 # Native Objects
 As described in the preface, KME extends the `object` type (called ObjectValue) to NativeValue. Indexing (with the `[]` operator) into such objects, will access the appropiate field via reflection.  
 Invoking or accessing native methods is currently not supported.  
