@@ -16,6 +16,8 @@ There are a few functions, added along side the default functions, which provide
 `$:Quaternion($x number, $y number, $z number, $w number)` -> Unity's `new Quaternion`  
 `$:ToEuler($quaternion object)` -> Convert from Quaternion to Vector3  
 `$:FromEuler($quaternion object)` -> Convert from Vector3 to Quaternion  
+## Karlson specific API
+`$:LocalPlayer()` -> gets `PlayerMovement.Instance`  
 # Native Objects
 As described in the preface, KME extends the `object` type (called ObjectValue) to NativeValue. Indexing (with the `[]` operator) into such objects, will access the appropiate field via reflection.  
 Invoking or accessing native methods is currently not supported.  
