@@ -1,6 +1,6 @@
 # Preface
 KME v3 brings with it a whole new dimension to making custom maps: custom scripts. You can now script your level, to make it more immersive.  
-The scripting language used by KME is [automataV2](https://github.com/devilExE3/automataV2), modified for .NET Framework. You can learn more about it's syntax at [automata.md](https://github.com/devilExE3/automataV2/blob/master/automata.md), with a few exceptions, detailed below.
+The scripting language used by KME is [automataV2](https://github.com/devilExE3/automataV2), modified for .NET Framework. You can learn more about its syntax at [automata.md](https://github.com/devilExE3/automataV2/blob/master/automata.md), with a few exceptions, detailed below.
 # Differences from automataV2
 The `$:print` function automatically includes a line break (`\n`), because KME uses Loadson's Log method.  
 The `$:getln` function is removed entirely.  
