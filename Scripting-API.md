@@ -22,5 +22,7 @@ Invoking or accessing native methods is currently not supported.
 Aditionally, KME will call some of your functions, and expect output from them (which is provided via the `return` keyword).  
 `$onwin()` -> called when the player touches the milk. Returning any true value (as per automata) will prevent winning, and let game continue to play.  
 `$onbreak($!collider name)` -> called when a glass object gets destroyed, with the gameobject's name. Returning any true value will destroy the object instantly, without any particles or slowmotion.  
+`$update($!deltaTime number)` -> Unity's Update callback  
+`$fixedupdate($!fixedDeltaTime number)` -> Unity's FixedUpdate callback  
 ### Note
 This wiki is work in progress, many features may be added, reworked or removed entirely.
