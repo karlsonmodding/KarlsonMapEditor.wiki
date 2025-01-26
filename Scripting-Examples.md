@@ -82,6 +82,7 @@ $onbreak = fun($!coll object, $!other object, $!reason number)
 nfu
 ```
 # Sliding door
+![Preview](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbjFjNWcyazAxMDJ1b2Z0ajJzajI5d2pjdTJqczVvNms0Y3QzZTR5cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Uw0uXD47NVBCs84VvJ/giphy.gif)
 ```py
 $door = $:GameObject:Find("door")
 $isMoving = 0
