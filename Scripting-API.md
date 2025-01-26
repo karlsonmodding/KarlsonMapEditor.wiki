@@ -28,7 +28,8 @@ Aditionally, KME will call some of your functions, and expect output from them (
 > `$!breakreason`:  
 > 0 - Unknown  
 > 1 - By Player Collider  
-> 2 - By Bullet
+> 2 - By Bullet  
+> 3 - From Boomer Explosion (not bullet)  
 
 `$update($!deltaTime number)` -> Unity's Update callback  
 `$fixedupdate($!fixedDeltaTime number)` -> Unity's FixedUpdate callback  
