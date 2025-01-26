@@ -24,7 +24,7 @@ Invoking or accessing native methods is currently not supported.
 # KME callbacks
 Aditionally, KME will call some of your functions, and expect output from them (which is provided via the `return` keyword).  
 `$onwin()` -> called when the player touches the milk. Returning any true value (as per automata) will prevent winning, and let game continue to play.  
-`$onbreak($!collider object, $!other object, $!breakreason number)` -> called when a glass object gets destroyed, with the glass instance, the collider instance of what collided and break reason. Returning any true value will destroy the object instantly, without any particles or slowmotion.  
+`$onbreak($!collider object, $!other object, $!breakreason number)` -> called when a glass object gets destroyed, with the glass instance, the collider instance of what collided and break reason. Returning non-true or non-number value will continue normal execution. Returning a positive value will destroy the object without any other effects. Returning a negative value won't destroy the object at all.
 > `$!breakreason`:  
 > 0 - Unknown  
 > 1 - By Player Collider  
